@@ -1,204 +1,216 @@
 {
-  "time": "2026-10-05T17:22:30.665Z",
+  "time": "2026-12-17T21:28:31.412Z",
   "os": "win32",
   "arch": "x64",
   "node": "v26.3.0",
-  "bun": "1.4.2",
+  "bun": "1.4.5",
   "adapter": "bin",
-  "coreVersion": "0.12.7",
-  "adapterVersion": "ActionsBase-core-0.12.7",
+  "coreVersion": "0.13.2",
+  "adapterVersion": "0.130.0",
   "results": [
     {
       "name": "add-small",
-      "time": 0.29000234
+      "time": 0.2197219
     },
     {
       "name": "findOne-small",
-      "time": 2.3865999999998166
+      "time": 2.442399999999907
     },
     {
       "name": "find-search-small",
-      "time": 69.9384
+      "time": 50.409000000000106
     },
     {
       "name": "find-paginated-small",
-      "time": 43.92970000000014
+      "time": 35.590200000000095
     },
     {
       "name": "updateOne-small",
-      "time": 28.382700000000114
+      "time": 22.71680000000015
     },
     {
       "name": "update-search-small",
-      "time": 287.49149999999963
+      "time": 179.71360000000004
     },
     {
       "name": "removeOne-small",
-      "time": 29.001000000000204
+      "time": 24.14969999999994
     },
     {
       "name": "remove-search-small",
-      "time": 135.57699999999977
+      "time": 87.87339999999995
     },
     {
       "name": "add-large",
-      "time": 0.2343246735
+      "time": 0.21793136500000002
     },
     {
       "name": "findOne-large",
-      "time": 0.585399999996298
+      "time": 0.5195999999996275
     },
     {
       "name": "find-search-large",
-      "time": 581.0702999999994
+      "time": 407.9945000000007
+    },
+    {
+      "name": "find-index-large",
+      "time": 384.96770000000106
     },
     {
       "name": "find-paginated-large",
-      "time": 429.92109999999957
+      "time": 303.66769999999815
     },
     {
       "name": "updateOne-large",
-      "time": 439.5106999999989
+      "time": 305.588499999998
     },
     {
       "name": "update-search-large",
-      "time": 634.0072
+      "time": 406.13990000000194
     },
     {
       "name": "removeOne-large",
-      "time": 425.9290000000037
+      "time": 290.4988999999987
     },
     {
       "name": "remove-search-large",
-      "time": 581.9881000000023
+      "time": 389.45700000000215
     },
     {
       "name": "add-small",
-      "time": 0.23441176
+      "time": 0.21969376000000002
     },
     {
       "name": "findOne-small",
-      "time": 2.3027000000001863
+      "time": 2.6141999999999825
     },
     {
       "name": "find-search-small",
-      "time": 59.228999999999814
+      "time": 50.23500000000013
     },
     {
       "name": "find-paginated-small",
-      "time": 42.65779999999995
+      "time": 42.041099999999915
     },
     {
       "name": "updateOne-small",
-      "time": 25.432200000000194
+      "time": 24.801699999999983
     },
     {
       "name": "update-search-small",
-      "time": 199.98939999999993
+      "time": 181.2820999999999
     },
     {
       "name": "removeOne-small",
-      "time": 23.623199999999997
+      "time": 21.58829999999989
     },
     {
       "name": "remove-search-small",
-      "time": 111.94790000000012
+      "time": 86.6282000000001
     },
     {
       "name": "add-large",
-      "time": 0.23075588800000002
+      "time": 0.22487907050000003
     },
     {
       "name": "findOne-large",
-      "time": 0.555899999999383
+      "time": 0.6440999999977066
     },
     {
       "name": "find-search-large",
-      "time": 595.7733999999982
+      "time": 432.72580000000016
+    },
+    {
+      "name": "find-index-large",
+      "time": 383.87400000000343
     },
     {
       "name": "find-paginated-large",
-      "time": 436.75940000000264
+      "time": 298.2650999999969
     },
     {
       "name": "updateOne-large",
-      "time": 436.6157000000021
+      "time": 322.0336000000025
     },
     {
       "name": "update-search-large",
-      "time": 613.0938000000024
+      "time": 428.0429000000004
     },
     {
       "name": "removeOne-large",
-      "time": 427.696100000001
+      "time": 295.7610999999961
     },
     {
       "name": "remove-search-large",
-      "time": 583.2910000000047
+      "time": 386.6366000000053
     },
     {
       "name": "add-small",
-      "time": 0.23244736000000002
+      "time": 0.21904528
     },
     {
       "name": "findOne-small",
-      "time": 2.2306000000003223
+      "time": 2.489900000000034
     },
     {
       "name": "find-search-small",
-      "time": 57.565500000000156
+      "time": 55.59349999999995
     },
     {
       "name": "find-paginated-small",
-      "time": 43.35979999999972
+      "time": 28.008600000000115
     },
     {
       "name": "updateOne-small",
-      "time": 24.967599999999948
+      "time": 21.779899999999998
     },
     {
       "name": "update-search-small",
-      "time": 210.9010000000003
+      "time": 190.7593999999999
     },
     {
       "name": "removeOne-small",
-      "time": 24.73160000000007
+      "time": 23.04240000000027
     },
     {
       "name": "remove-search-small",
-      "time": 98.49469999999974
+      "time": 89.50109999999995
     },
     {
       "name": "add-large",
-      "time": 0.2285578965
+      "time": 0.2185472845
     },
     {
       "name": "findOne-large",
-      "time": 0.6123999999981606
+      "time": 0.6482000000032713
     },
     {
       "name": "find-search-large",
-      "time": 595.0399999999936
+      "time": 528.4495000000024
+    },
+    {
+      "name": "find-index-large",
+      "time": 415.6799000000028
     },
     {
       "name": "find-paginated-large",
-      "time": 425.5957000000053
+      "time": 336.44140000000334
     },
     {
       "name": "updateOne-large",
-      "time": 427.63850000000093
+      "time": 368.57650000000285
     },
     {
       "name": "update-search-large",
-      "time": 588.5971999999965
+      "time": 410.2479999999996
     },
     {
       "name": "removeOne-large",
-      "time": 419.9968999999983
+      "time": 367.157100000004
     },
     {
       "name": "remove-search-large",
-      "time": 557.1294999999955
+      "time": 428.9655999999959
     }
   ]
 }
