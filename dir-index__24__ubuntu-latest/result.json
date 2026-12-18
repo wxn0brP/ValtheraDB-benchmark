@@ -1,204 +1,216 @@
 {
-  "time": "2026-10-06T09:23:22.735Z",
+  "time": "2026-12-18T12:52:50.267Z",
   "os": "linux",
   "arch": "x64",
-  "node": "v24.21.0",
+  "node": "v24.24.0",
   "bun": "N/A",
   "adapter": "dir-index",
-  "coreVersion": "0.12.7",
-  "adapterVersion": "0.120.4",
+  "coreVersion": "0.13.2",
+  "adapterVersion": "0.130.1",
   "results": [
     {
       "name": "add-small",
-      "time": 0.9055988907999999
+      "time": 0.4981861382
     },
     {
       "name": "findOne-small",
-      "time": 4.526012000000264
+      "time": 3.672537000000375
     },
     {
       "name": "find-search-small",
-      "time": 24.20322800000031
+      "time": 165.5062740000003
     },
     {
       "name": "find-paginated-small",
-      "time": 72.27610000000095
+      "time": 32.52976799999942
     },
     {
       "name": "updateOne-small",
-      "time": 145.56515099999888
+      "time": 100.35806500000035
     },
     {
       "name": "update-search-small",
-      "time": 823.8017409999993
+      "time": 2685.857997
     },
     {
       "name": "removeOne-small",
-      "time": 47.0817619999998
+      "time": 136.72130299999935
     },
     {
       "name": "remove-search-small",
-      "time": 612.4655939999993
+      "time": 3719.4402849999997
     },
     {
       "name": "add-large",
-      "time": 0.709597946615
+      "time": 0.39571569262000006
     },
     {
       "name": "findOne-large",
-      "time": 1.6002919999882579
+      "time": 2.844656000001123
     },
     {
       "name": "find-search-large",
-      "time": 2809.062590000016
+      "time": 1984.0490589999972
+    },
+    {
+      "name": "find-index-large",
+      "time": 2005.6659389999986
     },
     {
       "name": "find-paginated-large",
-      "time": 41.26009699999122
+      "time": 30.27304699999513
     },
     {
       "name": "updateOne-large",
-      "time": 1387.4510489999957
+      "time": 1024.1496219999972
     },
     {
       "name": "update-search-large",
-      "time": 3746.7821279999916
+      "time": 2663.4339760000003
     },
     {
       "name": "removeOne-large",
-      "time": 45.19398500001989
+      "time": 1987.5503089999984
     },
     {
       "name": "remove-search-large",
-      "time": 3003.6976040000154
+      "time": 2041.5391309999977
     },
     {
       "name": "add-small",
-      "time": 0.8932263634000001
+      "time": 0.49438939230000006
     },
     {
       "name": "findOne-small",
-      "time": 3.8103050000008807
+      "time": 3.6553750000002765
     },
     {
       "name": "find-search-small",
-      "time": 25.566869000000224
+      "time": 170.89133399999992
     },
     {
       "name": "find-paginated-small",
-      "time": 70.07806399999936
+      "time": 32.12412300000051
     },
     {
       "name": "updateOne-small",
-      "time": 139.57288799999878
+      "time": 108.16009200000008
     },
     {
       "name": "update-search-small",
-      "time": 811.8157289999999
+      "time": 2535.1985479999994
     },
     {
       "name": "removeOne-small",
-      "time": 45.41877299999942
+      "time": 134.35884999999962
     },
     {
       "name": "remove-search-small",
-      "time": 611.6253159999997
+      "time": 3669.064054999999
     },
     {
       "name": "add-large",
-      "time": 0.704865894695
+      "time": 0.40324907458000003
     },
     {
       "name": "findOne-large",
-      "time": 1.722994000010658
+      "time": 2.9352730000100564
     },
     {
       "name": "find-search-large",
-      "time": 2867.1342580000055
+      "time": 1985.9593649999879
+    },
+    {
+      "name": "find-index-large",
+      "time": 2003.0423090000113
     },
     {
       "name": "find-paginated-large",
-      "time": 41.207164999999804
+      "time": 29.982740000006743
     },
     {
       "name": "updateOne-large",
-      "time": 1412.052750999981
+      "time": 1023.7565659999964
     },
     {
       "name": "update-search-large",
-      "time": 3805.1729519999935
+      "time": 2675.402377999999
     },
     {
       "name": "removeOne-large",
-      "time": 44.665913000004366
+      "time": 1995.8180329999886
     },
     {
       "name": "remove-search-large",
-      "time": 3036.778065999999
+      "time": 2050.2032540000073
     },
     {
       "name": "add-small",
-      "time": 0.8678249539999999
+      "time": 0.4968600834
     },
     {
       "name": "findOne-small",
-      "time": 3.866600000001199
+      "time": 3.6017450000008466
     },
     {
       "name": "find-search-small",
-      "time": 22.53803499999958
+      "time": 170.7781499999992
     },
     {
       "name": "find-paginated-small",
-      "time": 74.70955200000026
+      "time": 34.59886800000004
     },
     {
       "name": "updateOne-small",
-      "time": 146.29319899999973
+      "time": 100.45054499999969
     },
     {
       "name": "update-search-small",
-      "time": 821.3027259999999
+      "time": 2536.110791
     },
     {
       "name": "removeOne-small",
-      "time": 45.75097099999948
+      "time": 134.02445200000057
     },
     {
       "name": "remove-search-small",
-      "time": 594.7219640000003
+      "time": 3632.2888600000006
     },
     {
       "name": "add-large",
-      "time": 0.69729428669
+      "time": 0.395900042025
     },
     {
       "name": "findOne-large",
-      "time": 1.5242290000023786
+      "time": 2.9249180000042543
     },
     {
       "name": "find-search-large",
-      "time": 2764.7234059999755
+      "time": 2014.619359999997
+    },
+    {
+      "name": "find-index-large",
+      "time": 2049.4626260000077
     },
     {
       "name": "find-paginated-large",
-      "time": 40.120135000004666
+      "time": 30.50292100000661
     },
     {
       "name": "updateOne-large",
-      "time": 1371.764977999992
+      "time": 1033.5989100000006
     },
     {
       "name": "update-search-large",
-      "time": 3720.6445509999758
+      "time": 2693.244034000003
     },
     {
       "name": "removeOne-large",
-      "time": 45.17500000001746
+      "time": 2010.3774479999993
     },
     {
       "name": "remove-search-large",
-      "time": 2999.175415000005
+      "time": 2079.594033000001
     }
   ]
 }
